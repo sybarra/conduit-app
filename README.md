@@ -10,6 +10,16 @@ This codebase was created to demonstrate a fully fledged fullstack application b
 
 ---
 
+## Lab notes
+Purpose: what differs in this fork from the upstream README below.
+
+Fork of [TonyMckes/conduit-realworld-example-app](https://github.com/TonyMckes/conduit-realworld-example-app), used as the app under test in a QA home lab. Docs: [user guide](docs/user-guide.md), [API notes](docs/api-notes.md).
+
+- `backend/.env.example` targets MySQL; for Postgres set `DEV_DB_DIALECT=postgres`.
+- Start the app once before seeding, or the seed fails on missing columns.
+
+---
+
 ## Getting Started
 
 These instructions will help you install and run the project on your local machine for development and testing.
